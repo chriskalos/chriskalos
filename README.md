@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @chriskalos
-- 📺 I run a YouTube channel called [Kalos Likes Computers](https://www.youtube.com/channel/UCSsHJShN9qNXqXD1j2emaqg)
-- 🎓 Software Development student at The American College of Greece
+- 📺 I run a YouTube channel called [Kalos Likes Computers](https://www.youtube.com/@KalosLikesComputers)
+- 🎓 Software Developer
 - 🌐 [chriskalos.xyz](https://chriskalos.xyz)
 
 <!---
